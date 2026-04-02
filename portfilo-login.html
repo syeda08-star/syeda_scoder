@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<link rel="stylesheet" href="portfilo.css">
+</head>
+
+<body class="login-bg">
+
+<div class="login-container">
+
+<h2>Login</h2>
+
+<input type="text" id="user" placeholder="Username">
+<input type="password" id="pass" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<p id="msg"></p>
+
+</div>
+
+<script>
+function login(){
+if(user.value=="syeda" && pass.value=="1234"){
+window.location="index.html";
+}else{
+msg.innerHTML="Wrong login";
+}
+}
+</script>
+
+</body>
+</html>

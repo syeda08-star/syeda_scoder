@@ -1,0 +1,199 @@
+body {
+margin: 0;
+font-family: 'Poppins', sans-serif;
+color: white;
+
+/* 🔥 BEST BACKGROUND */
+background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+background-size: cover;
+background-attachment: fixed;
+}
+
+/* NAVBAR */
+.glass {
+background: rgba(0,0,0,0.6);
+}
+
+.logo {
+color: gold !important;
+font-size: 26px;
+text-shadow: 0 0 10px gold;
+}
+
+.nav-link {
+color: white !important;
+}
+
+.nav-link:hover {
+color: gold !important;
+}
+
+/* HERO */
+.hero {
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+background-size: cover;
+}
+
+.gold {
+color: gold;
+}
+
+/* SECTIONS */
+.about, .projects, .profile {
+background: rgba(0,0,0,0.6);
+margin: 20px;
+padding: 40px;
+border-radius: 15px;
+}
+
+/* PROFILE */
+.profile-img {
+width: 150px;
+border-radius: 50%;
+border: 3px solid gold;
+box-shadow: 0 0 20px gold;
+}
+
+/* PROJECTS */
+.project-card {
+background: rgba(255,255,255,0.1);
+transition: 0.3s;
+}
+
+.project-card img {
+height: 200px;
+object-fit: cover;
+}
+
+.card h5{
+    color:white ;
+}
+.project-card:hover {
+transform: scale(1.05);
+box-shadow: 0 0 20px gold;
+}
+
+/* BUTTON */
+.btn-glow {
+background: gold;
+color: black;
+padding: 10px 25px;
+border-radius: 25px;
+}
+/* CONTACT PAGE */
+.contact-page {
+min-height: 100vh;
+padding: 120px 20px;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+
+/* Background */
+background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+url("https://images.unsplash.com/photo-1492724441997-5dc865305da7");
+
+background-size: cover;
+background-position: center;
+}
+
+/* Contact Box */
+.contact-page .container {
+background: rgba(0,0,0,0.7);
+padding: 40px;
+border-radius: 15px;
+box-shadow: 0 0 20px gold;
+max-width: 500px;
+}
+
+/* Headings */
+.contact-page h1 {
+color: gold;
+margin-bottom: 10px;
+}
+
+/* Text */
+.contact-page p {
+margin: 5px 0;
+}
+
+/* Links */
+.contact-page a {
+display: inline-block;
+margin-top: 15px;
+background: gold;
+color: black;
+padding: 10px 20px;
+border-radius: 25px;
+text-decoration: none;
+}
+
+.contact-page a:hover {
+box-shadow: 0 0 15px gold;
+}
+/* LOGIN PAGE */
+.login-bg {
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+
+/* Background */
+background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+
+background-size: cover;
+background-position: center;
+}
+
+/* Login Box */
+.login-container {
+background: rgba(0,0,0,0.8);
+padding: 40px;
+border-radius: 15px;
+text-align: center;
+box-shadow: 0 0 20px gold;
+}
+
+/* Heading */
+.login-container h2 {
+color: gold;
+margin-bottom: 20px;
+}
+
+/* Inputs */
+.login-container input {
+display: block;
+width: 250px;
+margin: 10px auto;
+padding: 10px;
+border: none;
+border-radius: 5px;
+outline: none;
+}
+
+/* Button */
+.login-container button {
+background: gold;
+border: none;
+padding: 10px 25px;
+margin-top: 10px;
+cursor: pointer;
+border-radius: 20px;
+}
+
+.login-container button:hover {
+box-shadow: 0 0 15px gold;
+}
+
+/* Message */
+#msg {
+margin-top: 10px;
+}
